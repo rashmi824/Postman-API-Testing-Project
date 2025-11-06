@@ -1,9 +1,10 @@
 # Postman-API-Testing-Project - Postman, Newman & Jenkins CI/CD 
 
-![Postman](https://upload.wikimedia.org/wikipedia/commons/c/c2/Postman_%28software%29.png)  
-![Newman](https://img.shields.io/badge/Newman-CLI-orange?logo=postman&logoColor=white)  
-![Jenkins](https://upload.wikimedia.org/wikipedia/commons/e/e9/Jenkins_logo.svg)  
-![Report](https://img.shields.io/badge/Report-HTML-green?logo=google-chrome)  
+![Postman](https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman)
+![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-blue?logo=jenkins)
+![Newman](https://img.shields.io/badge/Newman-CLI%20Runner-success?logo=postman)
+![Report](https://img.shields.io/badge/Report-HTML-green?logo=google-chrome)
+
 
 
 🚀 Overview
