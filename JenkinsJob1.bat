@@ -1,0 +1,1 @@
+newman run "C:\\Users\\ASUS\\Desktop\\POSTMAN\\Booking_API.json" -e "C:\\Users\\ASUS\\Desktop\\POSTMAN\\Environment.json" --reporters=cli,htmlextra
